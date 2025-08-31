@@ -1,0 +1,14 @@
+C:\msys64\home\dabar\Code\WorkingWithObjects\bin\Debug\net9.0\WorkingWithObjects.exe
+C:\msys64\home\dabar\Code\WorkingWithObjects\bin\Debug\net9.0\WorkingWithObjects.deps.json
+C:\msys64\home\dabar\Code\WorkingWithObjects\bin\Debug\net9.0\WorkingWithObjects.runtimeconfig.json
+C:\msys64\home\dabar\Code\WorkingWithObjects\bin\Debug\net9.0\WorkingWithObjects.dll
+C:\msys64\home\dabar\Code\WorkingWithObjects\bin\Debug\net9.0\WorkingWithObjects.pdb
+C:\msys64\home\dabar\Code\WorkingWithObjects\obj\Debug\net9.0\WorkingWithObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\msys64\home\dabar\Code\WorkingWithObjects\obj\Debug\net9.0\WorkingWithObjects.AssemblyInfoInputs.cache
+C:\msys64\home\dabar\Code\WorkingWithObjects\obj\Debug\net9.0\WorkingWithObjects.AssemblyInfo.cs
+C:\msys64\home\dabar\Code\WorkingWithObjects\obj\Debug\net9.0\WorkingWithObjects.csproj.CoreCompileInputs.cache
+C:\msys64\home\dabar\Code\WorkingWithObjects\obj\Debug\net9.0\WorkingWithObjects.dll
+C:\msys64\home\dabar\Code\WorkingWithObjects\obj\Debug\net9.0\refint\WorkingWithObjects.dll
+C:\msys64\home\dabar\Code\WorkingWithObjects\obj\Debug\net9.0\WorkingWithObjects.pdb
+C:\msys64\home\dabar\Code\WorkingWithObjects\obj\Debug\net9.0\WorkingWithObjects.genruntimeconfig.cache
+C:\msys64\home\dabar\Code\WorkingWithObjects\obj\Debug\net9.0\ref\WorkingWithObjects.dll

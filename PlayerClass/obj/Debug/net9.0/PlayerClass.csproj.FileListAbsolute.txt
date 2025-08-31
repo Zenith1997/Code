@@ -1,0 +1,14 @@
+C:\msys64\home\dabar\Code\PlayerClass\bin\Debug\net9.0\PlayerClass.exe
+C:\msys64\home\dabar\Code\PlayerClass\bin\Debug\net9.0\PlayerClass.deps.json
+C:\msys64\home\dabar\Code\PlayerClass\bin\Debug\net9.0\PlayerClass.runtimeconfig.json
+C:\msys64\home\dabar\Code\PlayerClass\bin\Debug\net9.0\PlayerClass.dll
+C:\msys64\home\dabar\Code\PlayerClass\bin\Debug\net9.0\PlayerClass.pdb
+C:\msys64\home\dabar\Code\PlayerClass\obj\Debug\net9.0\PlayerClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\msys64\home\dabar\Code\PlayerClass\obj\Debug\net9.0\PlayerClass.AssemblyInfoInputs.cache
+C:\msys64\home\dabar\Code\PlayerClass\obj\Debug\net9.0\PlayerClass.AssemblyInfo.cs
+C:\msys64\home\dabar\Code\PlayerClass\obj\Debug\net9.0\PlayerClass.csproj.CoreCompileInputs.cache
+C:\msys64\home\dabar\Code\PlayerClass\obj\Debug\net9.0\PlayerClass.dll
+C:\msys64\home\dabar\Code\PlayerClass\obj\Debug\net9.0\refint\PlayerClass.dll
+C:\msys64\home\dabar\Code\PlayerClass\obj\Debug\net9.0\PlayerClass.pdb
+C:\msys64\home\dabar\Code\PlayerClass\obj\Debug\net9.0\PlayerClass.genruntimeconfig.cache
+C:\msys64\home\dabar\Code\PlayerClass\obj\Debug\net9.0\ref\PlayerClass.dll

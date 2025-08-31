@@ -1,0 +1,5 @@
+C:\msys64\home\dabar\Code\Messy\obj\Debug\netcoreapp1.1\Messy.csproj.AssemblyReference.cache
+C:\msys64\home\dabar\Code\Messy\obj\Debug\netcoreapp1.1\Messy.GeneratedMSBuildEditorConfig.editorconfig
+C:\msys64\home\dabar\Code\Messy\obj\Debug\netcoreapp1.1\Messy.AssemblyInfoInputs.cache
+C:\msys64\home\dabar\Code\Messy\obj\Debug\netcoreapp1.1\Messy.AssemblyInfo.cs
+C:\msys64\home\dabar\Code\Messy\obj\Debug\netcoreapp1.1\Messy.csproj.CoreCompileInputs.cache

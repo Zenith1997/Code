@@ -1,0 +1,14 @@
+C:\msys64\home\dabar\Code\RobotDodge\bin\Debug\net9.0\RobotDodge.exe
+C:\msys64\home\dabar\Code\RobotDodge\bin\Debug\net9.0\RobotDodge.deps.json
+C:\msys64\home\dabar\Code\RobotDodge\bin\Debug\net9.0\RobotDodge.runtimeconfig.json
+C:\msys64\home\dabar\Code\RobotDodge\bin\Debug\net9.0\RobotDodge.dll
+C:\msys64\home\dabar\Code\RobotDodge\bin\Debug\net9.0\RobotDodge.pdb
+C:\msys64\home\dabar\Code\RobotDodge\obj\Debug\net9.0\RobotDodge.GeneratedMSBuildEditorConfig.editorconfig
+C:\msys64\home\dabar\Code\RobotDodge\obj\Debug\net9.0\RobotDodge.AssemblyInfoInputs.cache
+C:\msys64\home\dabar\Code\RobotDodge\obj\Debug\net9.0\RobotDodge.AssemblyInfo.cs
+C:\msys64\home\dabar\Code\RobotDodge\obj\Debug\net9.0\RobotDodge.csproj.CoreCompileInputs.cache
+C:\msys64\home\dabar\Code\RobotDodge\obj\Debug\net9.0\RobotDodge.dll
+C:\msys64\home\dabar\Code\RobotDodge\obj\Debug\net9.0\refint\RobotDodge.dll
+C:\msys64\home\dabar\Code\RobotDodge\obj\Debug\net9.0\RobotDodge.pdb
+C:\msys64\home\dabar\Code\RobotDodge\obj\Debug\net9.0\RobotDodge.genruntimeconfig.cache
+C:\msys64\home\dabar\Code\RobotDodge\obj\Debug\net9.0\ref\RobotDodge.dll

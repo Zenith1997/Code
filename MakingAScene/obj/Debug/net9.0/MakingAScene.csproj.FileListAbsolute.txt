@@ -1,0 +1,14 @@
+C:\msys64\home\dabar\Code\MakingAScene\bin\Debug\net9.0\MakingAScene.exe
+C:\msys64\home\dabar\Code\MakingAScene\bin\Debug\net9.0\MakingAScene.deps.json
+C:\msys64\home\dabar\Code\MakingAScene\bin\Debug\net9.0\MakingAScene.runtimeconfig.json
+C:\msys64\home\dabar\Code\MakingAScene\bin\Debug\net9.0\MakingAScene.dll
+C:\msys64\home\dabar\Code\MakingAScene\bin\Debug\net9.0\MakingAScene.pdb
+C:\msys64\home\dabar\Code\MakingAScene\obj\Debug\net9.0\MakingAScene.GeneratedMSBuildEditorConfig.editorconfig
+C:\msys64\home\dabar\Code\MakingAScene\obj\Debug\net9.0\MakingAScene.AssemblyInfoInputs.cache
+C:\msys64\home\dabar\Code\MakingAScene\obj\Debug\net9.0\MakingAScene.AssemblyInfo.cs
+C:\msys64\home\dabar\Code\MakingAScene\obj\Debug\net9.0\MakingAScene.csproj.CoreCompileInputs.cache
+C:\msys64\home\dabar\Code\MakingAScene\obj\Debug\net9.0\MakingAScene.dll
+C:\msys64\home\dabar\Code\MakingAScene\obj\Debug\net9.0\refint\MakingAScene.dll
+C:\msys64\home\dabar\Code\MakingAScene\obj\Debug\net9.0\MakingAScene.pdb
+C:\msys64\home\dabar\Code\MakingAScene\obj\Debug\net9.0\MakingAScene.genruntimeconfig.cache
+C:\msys64\home\dabar\Code\MakingAScene\obj\Debug\net9.0\ref\MakingAScene.dll

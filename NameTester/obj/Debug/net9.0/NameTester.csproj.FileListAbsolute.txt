@@ -1,0 +1,14 @@
+C:\msys64\home\dabar\Code\NameTester\bin\Debug\net9.0\NameTester.exe
+C:\msys64\home\dabar\Code\NameTester\bin\Debug\net9.0\NameTester.deps.json
+C:\msys64\home\dabar\Code\NameTester\bin\Debug\net9.0\NameTester.runtimeconfig.json
+C:\msys64\home\dabar\Code\NameTester\bin\Debug\net9.0\NameTester.dll
+C:\msys64\home\dabar\Code\NameTester\bin\Debug\net9.0\NameTester.pdb
+C:\msys64\home\dabar\Code\NameTester\obj\Debug\net9.0\NameTester.GeneratedMSBuildEditorConfig.editorconfig
+C:\msys64\home\dabar\Code\NameTester\obj\Debug\net9.0\NameTester.AssemblyInfoInputs.cache
+C:\msys64\home\dabar\Code\NameTester\obj\Debug\net9.0\NameTester.AssemblyInfo.cs
+C:\msys64\home\dabar\Code\NameTester\obj\Debug\net9.0\NameTester.csproj.CoreCompileInputs.cache
+C:\msys64\home\dabar\Code\NameTester\obj\Debug\net9.0\NameTester.dll
+C:\msys64\home\dabar\Code\NameTester\obj\Debug\net9.0\refint\NameTester.dll
+C:\msys64\home\dabar\Code\NameTester\obj\Debug\net9.0\NameTester.pdb
+C:\msys64\home\dabar\Code\NameTester\obj\Debug\net9.0\NameTester.genruntimeconfig.cache
+C:\msys64\home\dabar\Code\NameTester\obj\Debug\net9.0\ref\NameTester.dll

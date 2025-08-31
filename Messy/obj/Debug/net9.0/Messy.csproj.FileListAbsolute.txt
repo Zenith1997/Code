@@ -1,0 +1,14 @@
+C:\msys64\home\dabar\Code\Messy\obj\Debug\net9.0\Messy.GeneratedMSBuildEditorConfig.editorconfig
+C:\msys64\home\dabar\Code\Messy\obj\Debug\net9.0\Messy.AssemblyInfoInputs.cache
+C:\msys64\home\dabar\Code\Messy\obj\Debug\net9.0\Messy.AssemblyInfo.cs
+C:\msys64\home\dabar\Code\Messy\obj\Debug\net9.0\Messy.csproj.CoreCompileInputs.cache
+C:\msys64\home\dabar\Code\Messy\bin\Debug\net9.0\Messy.exe
+C:\msys64\home\dabar\Code\Messy\bin\Debug\net9.0\Messy.deps.json
+C:\msys64\home\dabar\Code\Messy\bin\Debug\net9.0\Messy.runtimeconfig.json
+C:\msys64\home\dabar\Code\Messy\bin\Debug\net9.0\Messy.dll
+C:\msys64\home\dabar\Code\Messy\bin\Debug\net9.0\Messy.pdb
+C:\msys64\home\dabar\Code\Messy\obj\Debug\net9.0\Messy.dll
+C:\msys64\home\dabar\Code\Messy\obj\Debug\net9.0\refint\Messy.dll
+C:\msys64\home\dabar\Code\Messy\obj\Debug\net9.0\Messy.pdb
+C:\msys64\home\dabar\Code\Messy\obj\Debug\net9.0\Messy.genruntimeconfig.cache
+C:\msys64\home\dabar\Code\Messy\obj\Debug\net9.0\ref\Messy.dll

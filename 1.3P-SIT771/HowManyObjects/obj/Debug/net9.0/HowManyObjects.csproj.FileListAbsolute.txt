@@ -1,0 +1,14 @@
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\bin\Debug\net9.0\HowManyObjects.exe
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\bin\Debug\net9.0\HowManyObjects.deps.json
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\bin\Debug\net9.0\HowManyObjects.runtimeconfig.json
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\bin\Debug\net9.0\HowManyObjects.dll
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\bin\Debug\net9.0\HowManyObjects.pdb
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\obj\Debug\net9.0\HowManyObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\obj\Debug\net9.0\HowManyObjects.AssemblyInfoInputs.cache
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\obj\Debug\net9.0\HowManyObjects.AssemblyInfo.cs
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\obj\Debug\net9.0\HowManyObjects.csproj.CoreCompileInputs.cache
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\obj\Debug\net9.0\HowManyObjects.dll
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\obj\Debug\net9.0\refint\HowManyObjects.dll
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\obj\Debug\net9.0\HowManyObjects.pdb
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\obj\Debug\net9.0\HowManyObjects.genruntimeconfig.cache
+C:\msys64\home\dabar\Code\1.3P-SIT771\HowManyObjects\obj\Debug\net9.0\ref\HowManyObjects.dll

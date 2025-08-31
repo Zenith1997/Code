@@ -1,0 +1,14 @@
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\bin\Debug\net9.0\HelloUser.exe
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\bin\Debug\net9.0\HelloUser.deps.json
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\bin\Debug\net9.0\HelloUser.runtimeconfig.json
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\bin\Debug\net9.0\HelloUser.dll
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\bin\Debug\net9.0\HelloUser.pdb
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\obj\Debug\net9.0\HelloUser.GeneratedMSBuildEditorConfig.editorconfig
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\obj\Debug\net9.0\HelloUser.AssemblyInfoInputs.cache
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\obj\Debug\net9.0\HelloUser.AssemblyInfo.cs
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\obj\Debug\net9.0\HelloUser.csproj.CoreCompileInputs.cache
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\obj\Debug\net9.0\HelloUser.dll
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\obj\Debug\net9.0\refint\HelloUser.dll
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\obj\Debug\net9.0\HelloUser.pdb
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\obj\Debug\net9.0\HelloUser.genruntimeconfig.cache
+C:\msys64\home\dabar\Code\2.1P-SIT771\HelloUser\obj\Debug\net9.0\ref\HelloUser.dll
